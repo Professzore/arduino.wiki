@@ -1,2 +1,2 @@
 Just a simple picture of wiring
-![How to wire](https://www.dropbox.com/s/simcgi2y18niqwb/indexkep.jpg?dl=0)
+![How to wire](https://photos-3.dropbox.com/t/2/AABT1o01FXB9WBVqd_zYQ4YyEwIYlfRyXC1EPpi6T_70dg/12/68351537/jpeg/32x32/1/_/1/2/indexkep.jpg/EKvbkDUYy-sDIAcoBw/ymAPIQ2czF2Yt7KJZZhcIuNs819nBCuF-jdDkqteWfM?size=1600x1200&size_mode=3)
